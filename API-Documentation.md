@@ -1,5 +1,3 @@
-**All responses must be encoded in JSON and have the appropriate Content-Type header**
-
 ## URLs
 | Environment | Domain |
 |--------|-------------|
